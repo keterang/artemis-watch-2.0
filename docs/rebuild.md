@@ -1,4 +1,4 @@
-# Teardown and rebuild
+# Rebuild
 
 > [!CAUTION]
 > Unplug USB before opening the case. Do not bend, pry or puncture the battery pouch.
