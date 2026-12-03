@@ -6,7 +6,7 @@
 
 I bought CircuitMess's NASA-themed Artemis Watch 2.0 down to its parts, put it back together, and changed its software to my liking.
 
-[Timeline](docs/timeline.md) · [Thought process](docs/thought-process.md) · [Teardown and rebuild](docs/teardown-and-rebuild.md) · [Hardware](docs/hardware.md) · [Software](docs/software.md) · [Sources](docs/sources.md)
+[Timeline](docs/timeline.md) · [Thought process](docs/thought-process.md) · [Rebuild](doc/rebuild.md) · [Hardware](docs/hardware.md) · [Software](docs/software.md) · [Sources](docs/sources.md)
 
 | Before: running, 14:41 | After: rebuilt and booting, 15:08 |
 |---|---|
