@@ -27,10 +27,3 @@
 | WiFi 4 and Bluetooth 5 | CNX Software, through a search summary | Follows from the module |
 | No heart rate or SpO2 sensor | Notebookcheck | None visible |
 
-## Where sources disagree
-
-| Topic | One says | Another says | What I do |
-|---|---|---|---|
-| Display size | 1.14 inch | 1.44 inch (same article, CNX Software) | Left open; not measured |
-| Price | $129 at launch | $149 on the product page | Both noted; what I paid is not recorded |
-| Assembly | "No assembly required" and "arrives fully assembled" | A generic product card mentions a build guide | Treated as sold assembled |
