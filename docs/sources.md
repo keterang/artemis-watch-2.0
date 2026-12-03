@@ -15,7 +15,3 @@ Checked on 2026-12-03.
 | [GC_Artemis-Firmware](https://github.com/CircuitMess/GC_Artemis-Firmware) and [releases](https://github.com/CircuitMess/GC_Artemis-Firmware/releases) | Build, flash, restore, versions | Read |
 | [Notebookcheck](https://www.notebookcheck.net/NASA-Artemis-Watch-2-0-launches-as-a-retro-futuristic-Pip-Boy-for-129.1267096.0.html) | Launch date, price, sensors | Read |
 | [CNX Software](https://www.cnx-software.com/2026/04/07/nasa-artemis-watch-2-0-an-esp32-s3-powered-nasa-inspired-wearable-kit-for-education/) | Module, memory, display size conflict | Search summary only; the page timed out |
-
-## Style references
-
-The layout borrows from [ZSWatch](https://github.com/ZSWatch/ZSWatch) (photo pairs, hardware list), [superpowers](https://github.com/obra/superpowers) (numbered workflow), [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) (badges, link bar, checklists) and [nginx](https://github.com/nginx/nginx) (table of contents, alert blocks).
