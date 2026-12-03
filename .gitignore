@@ -1,0 +1,15 @@
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ESP-IDF
+build/
+sdkconfig.old
+managed_components/
+*.bin
+*.elf
+*.map
+
+# Unredacted originals must never be committed
+originals/
