@@ -1,47 +1,7 @@
 # Teardown and rebuild
 
-Every step below follows the photos from 2026-10-05.
-
 > [!CAUTION]
 > Unplug USB before opening the case. Do not bend, pry or puncture the battery pouch.
-
-## Tools
-
-A small screwdriver for the three case screws. The exact size is not recorded.
-
-## Teardown
-
-### 1. Remove the three case screws
-
-Two sit at the display end and one at the USB end.
-
-![Back of the case](../media/2026-10-05_144242_back-case-closed.jpg)
-
-### 2. Open the case
-
-The battery sits in the back half, under the PCB. It stays tethered by its red and black leads.
-
-![Case opened](../media/2026-10-05_145248_case-opened.jpg)
-
-### 3. Free the display
-
-It lifts off the PCB but stays attached by a flat flex. Release the connector latch before pulling the flex.
-
-![Display lifted](../media/2026-10-05_145422_display-lifted.jpg)
-
-### 4. Take out the panel and battery
-
-| Panel, art side | Panel, NO STEP side | Battery |
-|---|---|---|
-| ![](../media/2026-10-05_145450_art-panel-front.jpg) | ![](../media/2026-10-05_145458_art-panel-no-step.jpg) | ![](../media/2026-10-05_145826_battery-600mah.jpg) |
-
-### 5. Fully apart
-
-| PCB | Display back and screws | Case halves |
-|---|---|---|
-| ![](../media/2026-10-05_145832_main-pcb.jpg) | ![](../media/2026-10-05_145854_display-back-and-screws.jpg) | ![](../media/2026-10-05_145903_clear-case-halves.jpg) |
-
-![Everything laid out](../media/2026-10-05_145946_all-parts.jpg)
 
 ## Rebuild
 
